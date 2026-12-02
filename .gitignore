@@ -3,3 +3,6 @@
 *.db-wal
 *.db-shm
 /dist/
+
+# Private project docs (never publish)
+PLAN.md
